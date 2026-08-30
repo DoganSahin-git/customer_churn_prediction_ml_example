@@ -1,4 +1,4 @@
-# Customer Churn Prediction
+# Customer Churn Prediction ML Example
 
 Predicting which telecom customers are likely to cancel their subscription, using the [IBM Telco Customer Churn dataset](https://github.com/IBM/telco-customer-churn-on-icp4d) (7,043 customers, 20 features).
 
